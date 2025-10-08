@@ -8,7 +8,7 @@ import sys
 MODEL_PATH = 'best.pt'
 
 # --- IMPORTANTE: Coloque o nome da sua imagem de teste aqui ---
-IMAGE_PATH = 'sua_imagem_de_teste.jpg'
+IMAGE_PATH = 'teste1.jpg'
 
 # --- 2. CARREGAR O MODELO ---
 try:
